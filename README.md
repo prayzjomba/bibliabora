@@ -6,8 +6,7 @@
 The best bible app with a user-friendly interface,with more than 500 languages, offline access, no ads, and it is completely **FREE**
 
 ## v2.0.4-003 (BETA)        ---    (updated on Dec 22, 2026)
-### Fixed bugs, new UI, new features, fast search, background music, High quality audio, added new Servers, Multiple Narrators on KJV, NKJV, NIV, ESV, NLT, Swahili, Spanish, Luganda, more to come.
-Fixed highlights, favorites, notes, backup & restore; expanded search to include topics and questions.
+### Fixed bugs, added highlights, favorites, notes, backup & restore; expanded search to include topics and questions.
 
 <p align="center">
 	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-13.jpg" width="400px"/>
