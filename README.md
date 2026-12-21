@@ -9,10 +9,11 @@ The best bible app with a user-friendly interface,with more than 500 languages, 
 ### Fixed bugs, added highlights, favorites, notes, backup & restore; expanded search to include topics and questions.
 
 <p align="center">
-	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-13.jpg" width="300px"/>
-	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-14.jpg" width="300px"/>
-	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-15.jpg" width="300px"/>
-	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-16.jpg" width="300px"/>
+	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-13.jpg" width="350px"/>
+	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-14.jpg" width="350px"/>
+	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-15.jpg" width="350px"/>
+	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-16.jpg" width="350px"/>
+	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-17.jpg" width="350px"/>
 </p>
 
 [![image1](https://github.com/prayzjomba/bibliabora/blob/main/logo/d1-v204.png)](https://github.com/prayzjomba/bibliabora/releases/download/v2.0.4/BibliaBora_v2.0.4-003.apk)
