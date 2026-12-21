@@ -5,9 +5,16 @@
 
 The best bible app with a user-friendly interface,with more than 500 languages, offline access, no ads, and it is completely **FREE**
 
-## v2.0.4-001 (BETA)        ---    (updated on Nov 03, 2026)
+## v2.0.4-003 (BETA)        ---    (updated on Dec 22, 2026)
 ### Fixed bugs, new UI, new features, fast search, background music, High quality audio, added new Servers, Multiple Narrators on KJV, NKJV, NIV, ESV, NLT, Swahili, Spanish, Luganda, more to come.
-**Not working** verse highlightight, multi-copy, notes with tags, treasure. 
+Fixed highlights, favorites, notes, backup & restore; expanded search to include topics and questions.
+
+<p align="center">
+	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-13.jpg" width="400px"/>
+	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-14.jpg" width="400px"/>
+	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-15.jpg" width="400px"/>
+	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-16.jpg" width="400px"/>
+</p>
 
 <p align="center">
 	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-1.jpg" width="400px"/>
@@ -24,8 +31,8 @@ The best bible app with a user-friendly interface,with more than 500 languages, 
 	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-12.jpg" width="400px"/>
 </p>
 
-[![image1](https://github.com/prayzjomba/bibliabora/blob/main/logo/d1-v204.png)](https://github.com/prayzjomba/bibliabora/releases/download/v2.0.4/BibliaBora_v2.0.4.apk)
-[![image1](https://github.com/prayzjomba/bibliabora/blob/main/logo/d2-v204.png)](https://github.com/prayzjomba/bibliabora/releases/download/v2.0.4/BibliaBora_v2.0.4-offline.apk)
+[![image1](https://github.com/prayzjomba/bibliabora/blob/main/logo/d1-v204.png)](https://github.com/prayzjomba/bibliabora/releases/download/v2.0.4/BibliaBora_v2.0.4-003.apk)
+[![image1](https://github.com/prayzjomba/bibliabora/blob/main/logo/d2-v204.png)](https://github.com/prayzjomba/bibliabora/releases/download/v2.0.4/BibliaBora_v2.0.4-003-offline.apk)
 
 With the second button, you can access **500** languages offline without data **(300 MB)** APK.
 
