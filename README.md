@@ -5,7 +5,7 @@
 
 The best bible app with a user-friendly interface,with more than 500 languages, offline access, no ads, and it is completely **FREE**
 
-## v2.0.4-003 (BETA)        ---    (updated on Dec 22, 2026)
+## v2.0.4-004 (BETA)        ---    (updated on Dec 22, 2026)
 ### Fixed bugs, added highlights, favorites, notes, backup & restore; expanded search to include topics and questions.
 
 <p align="center">
@@ -16,8 +16,8 @@ The best bible app with a user-friendly interface,with more than 500 languages, 
 	<img src="https://github.com/prayzjomba/bibliabora/blob/main/screenshots/v204-17.jpg" width="350px"/>
 </p>
 
-[![image1](https://github.com/prayzjomba/bibliabora/blob/main/logo/d1-v204.png)](https://github.com/prayzjomba/bibliabora/releases/download/v2.0.4/BibliaBora_v2.0.4-003.apk)
-[![image1](https://github.com/prayzjomba/bibliabora/blob/main/logo/d2-v204.png)](https://github.com/prayzjomba/bibliabora/releases/download/v2.0.4/BibliaBora_v2.0.4-003-offline.apk)
+[![image1](https://github.com/prayzjomba/bibliabora/blob/main/logo/d1-v204.png)](https://github.com/prayzjomba/bibliabora/releases/download/v2.0.4/BibliaBora_v2.0.4-004.apk)
+[![image1](https://github.com/prayzjomba/bibliabora/blob/main/logo/d2-v204.png)](https://github.com/prayzjomba/bibliabora/releases/download/v2.0.4/BibliaBora_v2.0.4-004-offline.apk)
 
 ## v2.0.4-001 (BETA)        ---    (updated on Nov 03, 2026)
 <p align="center">
